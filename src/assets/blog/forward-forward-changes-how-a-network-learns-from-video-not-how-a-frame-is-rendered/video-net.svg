@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1197" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+<title id="title">The recurrent net the paper uses to process video</title>
+<desc id="desc">Each hidden layer at time t takes the normalized layers below and above it at time t − 1.</desc>
+<defs>
+<marker id="up" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3b82f6"/></marker>
+<marker id="down" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a78bfa"/></marker>
+<marker id="init" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3b82f6"/></marker>
+<marker id="axis" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa4b2"/></marker>
+</defs>
+<rect width="720" height="1197" fill="#0d1526"/>
+<text x="24" y="50" fill="#e6edf3" font-size="26" text-anchor="start" font-weight="600">The recurrent net the paper</text>
+<text x="24" y="83" fill="#e6edf3" font-size="26" text-anchor="start" font-weight="600">uses to process video</text>
+<text x="24" y="121" fill="#9aa4b2" font-size="22" text-anchor="start">Redrawn after Figure 3 of Hinton (2022), in this</text>
+<text x="24" y="151" fill="#9aa4b2" font-size="22" text-anchor="start">blog's style.</text>
+<text x="24" y="185" fill="#9aa4b2" font-size="22" text-anchor="start">Each hidden layer at time t takes the normalized</text>
+<text x="24" y="215" fill="#9aa4b2" font-size="22" text-anchor="start">layers below and above it at time t − 1.</text>
+<line x1="24" y1="254" x2="54" y2="254" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#up)"/>
+<text x="66" y="261" fill="#9aa4b2" font-size="22" text-anchor="start">bottom-up input</text>
+<line x1="279" y1="254" x2="309" y2="254" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#down)"/>
+<text x="321" y="261" fill="#9aa4b2" font-size="22" text-anchor="start">top-down input</text>
+<line x1="24" y1="290" x2="54" y2="290" stroke="#6e7681" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="66" y="297" fill="#9aa4b2" font-size="22" text-anchor="start">clamped: same frame and label every step</text>
+<line x1="24" y1="326" x2="54" y2="326" stroke="#3b82f6" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#init)"/>
+<text x="66" y="333" fill="#9aa4b2" font-size="22" text-anchor="start">first step: one bottom-up pass</text>
+<line x1="200" y1="847" x2="272" y2="847" stroke="#6e7681" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="200" y1="835" x2="272" y2="711" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#up)"/>
+<line x1="200" y1="563" x2="272" y2="687" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#down)"/>
+<line x1="200" y1="687" x2="272" y2="563" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#up)"/>
+<line x1="200" y1="415" x2="272" y2="539" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#down)"/>
+<line x1="200" y1="403" x2="272" y2="403" stroke="#6e7681" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="448" y1="847" x2="520" y2="847" stroke="#6e7681" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="448" y1="835" x2="520" y2="711" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#up)"/>
+<line x1="448" y1="563" x2="520" y2="687" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#down)"/>
+<line x1="448" y1="687" x2="520" y2="563" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#up)"/>
+<line x1="448" y1="415" x2="520" y2="539" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#down)"/>
+<line x1="448" y1="403" x2="520" y2="403" stroke="#6e7681" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="112" y1="811" x2="112" y2="735" stroke="#3b82f6" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#init)"/>
+<line x1="112" y1="663" x2="112" y2="587" stroke="#3b82f6" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#init)"/>
+<rect x="24" y="811" width="176" height="72" rx="10" fill="#0d1526" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="112" y="841" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">frame</text>
+<text x="112" y="868" fill="#9aa4b2" font-size="22" text-anchor="middle">pixels</text>
+<rect x="24" y="663" width="176" height="72" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="112" y="693" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">hidden 1</text>
+<text x="112" y="720" fill="#9aa4b2" font-size="22" text-anchor="middle">2,000 ReLUs</text>
+<rect x="24" y="515" width="176" height="72" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="112" y="545" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">hidden 2</text>
+<text x="112" y="572" fill="#9aa4b2" font-size="22" text-anchor="middle">2,000 ReLUs</text>
+<rect x="24" y="367" width="176" height="72" rx="10" fill="#0d1526" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="112" y="397" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">label</text>
+<text x="112" y="424" fill="#9aa4b2" font-size="22" text-anchor="middle">one of 10</text>
+<text x="112" y="917" fill="#9aa4b2" font-size="22" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace">t − 1</text>
+<rect x="272" y="811" width="176" height="72" rx="10" fill="#0d1526" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="360" y="841" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">frame</text>
+<text x="360" y="868" fill="#9aa4b2" font-size="22" text-anchor="middle">pixels</text>
+<rect x="272" y="663" width="176" height="72" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="360" y="693" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">hidden 1</text>
+<text x="360" y="720" fill="#9aa4b2" font-size="22" text-anchor="middle">2,000 ReLUs</text>
+<rect x="272" y="515" width="176" height="72" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="360" y="545" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">hidden 2</text>
+<text x="360" y="572" fill="#9aa4b2" font-size="22" text-anchor="middle">2,000 ReLUs</text>
+<rect x="272" y="367" width="176" height="72" rx="10" fill="#0d1526" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="360" y="397" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">label</text>
+<text x="360" y="424" fill="#9aa4b2" font-size="22" text-anchor="middle">one of 10</text>
+<text x="360" y="917" fill="#9aa4b2" font-size="22" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace">t</text>
+<rect x="520" y="811" width="176" height="72" rx="10" fill="#0d1526" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="608" y="841" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">frame</text>
+<text x="608" y="868" fill="#9aa4b2" font-size="22" text-anchor="middle">pixels</text>
+<rect x="520" y="663" width="176" height="72" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="608" y="693" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">hidden 1</text>
+<text x="608" y="720" fill="#9aa4b2" font-size="22" text-anchor="middle">2,000 ReLUs</text>
+<rect x="520" y="515" width="176" height="72" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="608" y="545" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">hidden 2</text>
+<text x="608" y="572" fill="#9aa4b2" font-size="22" text-anchor="middle">2,000 ReLUs</text>
+<rect x="520" y="367" width="176" height="72" rx="10" fill="#0d1526" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="608" y="397" fill="#e6edf3" font-size="22" text-anchor="middle" font-weight="600">label</text>
+<text x="608" y="424" fill="#9aa4b2" font-size="22" text-anchor="middle">one of 10</text>
+<text x="608" y="917" fill="#9aa4b2" font-size="22" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace">t + 1</text>
+<line x1="24" y1="937" x2="696" y2="937" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#axis)"/>
+<text x="696" y="967" fill="#6e7681" font-size="22" text-anchor="end">time steps</text>
+<text x="24" y="1013" fill="#6e7681" font-size="22" text-anchor="start">In the experiment every frame is the same MNIST</text>
+<text x="24" y="1043" fill="#6e7681" font-size="22" text-anchor="start">digit: "a rather boring video" (p. 5).</text>
+<text x="24" y="1073" fill="#6e7681" font-size="22" text-anchor="start">The paper uses two or three hidden layers of 2,000</text>
+<text x="24" y="1103" fill="#6e7681" font-size="22" text-anchor="start">units; two are drawn here.</text>
+<text x="24" y="1133" fill="#6e7681" font-size="22" text-anchor="start">8 damped synchronous iterations (new state = 0.3 old</text>
+<text x="24" y="1163" fill="#6e7681" font-size="22" text-anchor="start">+ 0.7 computed); 1.31% test error (p. 7).</text>
+</svg>

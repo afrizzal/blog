@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1168" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+<title>Two ways to train the same layers</title>
+<desc>Backpropagation sends error derivatives back through the layers — Forward-Forward runs the same forward pass twice, on different data.</desc>
+<defs>
+<marker id="forward" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b82f6"/></marker>
+<marker id="backward" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d29922"/></marker>
+<marker id="positive" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#22d3ee"/></marker>
+<marker id="negative" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="720" height="1168" fill="#0d1526"/>
+<text x="24" y="50" fill="#e6edf3" font-size="26" font-weight="600" text-anchor="start">Two ways to train the same layers</text>
+<text x="24" y="86" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">Backpropagation sends error derivatives back through</text>
+<text x="24" y="116" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">the layers. Forward-Forward runs the same forward</text>
+<text x="24" y="146" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">pass twice, on different data.</text>
+<line x1="24" x2="54" y1="183" y2="183" stroke="#3b82f6" stroke-width="3" marker-end="url(#forward)"/>
+<text x="66" y="190" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">forward pass: data through the layers</text>
+<line x1="54" x2="24" y1="216" y2="216" stroke="#d29922" stroke-width="3" marker-end="url(#backward)"/>
+<text x="66" y="223" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">backward pass: error derivatives back</text>
+<line x1="24" x2="54" y1="249" y2="249" stroke="#22d3ee" stroke-width="3" marker-end="url(#positive)"/>
+<text x="66" y="256" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">positive pass: real data</text>
+<line x1="24" x2="54" y1="282" y2="282" stroke="#a78bfa" stroke-width="3" marker-end="url(#negative)"/>
+<text x="66" y="289" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">negative pass: negative data</text>
+<text x="24" y="349" fill="#e6edf3" font-size="24" font-weight="600" text-anchor="start">Backpropagation</text>
+<line x1="81.6" x2="81.6" y1="412" y2="424" stroke="#3b82f6" stroke-width="2"/>
+<line x1="220.79999999999998" x2="220.79999999999998" y1="412" y2="424" stroke="#3b82f6" stroke-width="2"/>
+<line x1="360" x2="360" y1="412" y2="424" stroke="#3b82f6" stroke-width="2"/>
+<line x1="499.19999999999993" x2="499.19999999999993" y1="412" y2="424" stroke="#3b82f6" stroke-width="2"/>
+<line x1="638.4" x2="638.4" y1="412" y2="424" stroke="#3b82f6" stroke-width="2"/>
+<line x1="81.6" x2="638.4" y1="412" y2="412" stroke="#3b82f6" stroke-width="3" marker-end="url(#forward)"/>
+<text x="81.6" y="395" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">activities stored for later</text>
+<rect x="24" y="432" width="115.2" height="56" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="81.6" y="467" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">input</text>
+<rect x="163.2" y="432" width="115.2" height="56" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="220.79999999999998" y="467" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">layer 1</text>
+<rect x="302.4" y="432" width="115.2" height="56" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="360" y="467" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">layer 2</text>
+<rect x="441.59999999999997" y="432" width="115.2" height="56" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="499.19999999999993" y="467" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">layer 3</text>
+<rect x="580.8" y="432" width="115.2" height="56" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="638.4" y="467" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">loss</text>
+<line x1="220.79999999999998" x2="220.79999999999998" y1="508" y2="496" stroke="#d29922" stroke-width="2"/>
+<line x1="360" x2="360" y1="508" y2="496" stroke="#d29922" stroke-width="2"/>
+<line x1="499.19999999999993" x2="499.19999999999993" y1="508" y2="496" stroke="#d29922" stroke-width="2"/>
+<line x1="638.4" x2="638.4" y1="508" y2="496" stroke="#d29922" stroke-width="2"/>
+<line x1="638.4" x2="220.79999999999998" y1="508" y2="508" stroke="#d29922" stroke-width="3" marker-end="url(#backward)"/>
+<text x="220.79999999999998" y="542" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">derivatives, layer by layer</text>
+<text x="24" y="586" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">Every layer waits for the error to come back, so its</text>
+<text x="24" y="616" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">activities have to be kept until it does.</text>
+<path d="M24 652h672" fill="none" stroke="#243048" stroke-width="1"/>
+<text x="24" y="705" fill="#e6edf3" font-size="24" font-weight="600" text-anchor="start">Forward-Forward</text>
+<line x1="99" x2="99" y1="768" y2="780" stroke="#22d3ee" stroke-width="2"/>
+<line x1="273" x2="273" y1="768" y2="780" stroke="#22d3ee" stroke-width="2"/>
+<line x1="447" x2="447" y1="768" y2="780" stroke="#22d3ee" stroke-width="2"/>
+<line x1="621" x2="621" y1="768" y2="780" stroke="#22d3ee" stroke-width="2"/>
+<line x1="99" x2="621" y1="768" y2="768" stroke="#22d3ee" stroke-width="3" marker-end="url(#positive)"/>
+<text x="99" y="751" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">raise each layer's goodness</text>
+<rect x="24" y="788" width="150" height="76" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="99" y="833" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">input</text>
+<rect x="198" y="788" width="150" height="76" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="273" y="819" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">layer 1</text>
+<text x="273" y="847" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="middle">own goal</text>
+<rect x="372" y="788" width="150" height="76" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="447" y="819" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">layer 2</text>
+<text x="447" y="847" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="middle">own goal</text>
+<rect x="546" y="788" width="150" height="76" rx="10" fill="#111b2e" stroke="#243048" stroke-width="1"/>
+<text x="621" y="819" fill="#e6edf3" font-size="22" font-weight="400" text-anchor="middle">layer 3</text>
+<text x="621" y="847" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="middle">own goal</text>
+<line x1="99" x2="99" y1="884" y2="872" stroke="#a78bfa" stroke-width="2"/>
+<line x1="273" x2="273" y1="884" y2="872" stroke="#a78bfa" stroke-width="2"/>
+<line x1="447" x2="447" y1="884" y2="872" stroke="#a78bfa" stroke-width="2"/>
+<line x1="621" x2="621" y1="884" y2="872" stroke="#a78bfa" stroke-width="2"/>
+<line x1="99" x2="621" y1="884" y2="884" stroke="#a78bfa" stroke-width="3" marker-end="url(#negative)"/>
+<text x="99" y="918" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">lower each layer's goodness</text>
+<text x="24" y="962" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">Each layer learns from its own goodness and passes</text>
+<text x="24" y="992" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">only the direction of its output to the next layer</text>
+<text x="24" y="1022" fill="#9aa4b2" font-size="22" font-weight="400" text-anchor="start">(pp. 2–3).</text>
+<text x="24" y="1076" fill="#6e7681" font-size="22" font-weight="400" text-anchor="start">After Hinton (2022), section 2. Three hidden layers</text>
+<text x="24" y="1106" fill="#6e7681" font-size="22" font-weight="400" text-anchor="start">are drawn for illustration; the MNIST nets in the</text>
+<text x="24" y="1136" fill="#6e7681" font-size="22" font-weight="400" text-anchor="start">paper have four.</text>
+</svg>
